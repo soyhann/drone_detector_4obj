@@ -30,6 +30,28 @@ truth \ pred   drone  helicopter  airplane  bird  none
 
 ---
 
+## Model in action
+
+The model on real footage — **drones detected, look-alikes correctly classified** (so in drone / no-drone mode,
+helicopters, airplanes and birds never trigger):
+
+<table>
+  <tr>
+    <td align="center"><img src="assets/demo_drone_field.jpg" height="150"><br><sub><b>drone</b> 0.87</sub></td>
+    <td align="center"><img src="assets/demo_drone_sky.jpg" height="150"><br><sub><b>drone</b> 0.86</sub></td>
+    <td align="center"><img src="assets/demo_drone_distant.jpg" height="150"><br><sub><b>drone</b> 0.76 (distant)</sub></td>
+    <td align="center"><img src="assets/demo_drone_closeup.jpg" height="150"><br><sub><b>drone</b> 0.88</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="assets/demo_helicopter.jpg" height="150"><br><sub>helicopter 0.70 — <i>not a drone</i></sub></td>
+    <td align="center"><img src="assets/demo_airplane.jpg" height="150"><br><sub>airplane 0.92 — <i>not a drone</i></sub></td>
+    <td align="center"><img src="assets/demo_birds.jpg" height="150"><br><sub>birds — <i>not a drone</i></sub></td>
+    <td></td>
+  </tr>
+</table>
+
+---
+
 ## Samples
 
 **Training dataset**:
