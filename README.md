@@ -120,7 +120,7 @@ sources **disjoint** from training:
 
 | Origin | imgs | reference |
 |---|--:|---|
-| Halmstad Drone-detection | 62 | [github.com/DroneDetectionThesis/Drone-detection-dataset](https://github.com/DroneDetectionThesis/Drone-detection-dataset) |
+| Halmstad Drone-detection | 62 | [GitHub](https://github.com/DroneDetectionThesis/Drone-detection-dataset) |
 | Web images (2026, photos-only, filtered) | 388 | mixed web hosts |
 
 ---
