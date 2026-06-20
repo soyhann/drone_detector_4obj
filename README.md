@@ -105,7 +105,7 @@ Negatives — airplanes, helicopters, birds (each its own class) + background (t
 | Source | Provides | Link | License |
 |---|---|---|---|
 | s1nqu | airplane / heli / bird | [Roboflow Universe](https://universe.roboflow.com/) | CC BY 4.0 |
-| airplane-heli-bird | airplane / heli / bird | [Roboflow Universe](https://universe.roboflow.com/) | CC BY 4.0 |
+| airplane-heli-bird | airplane / heli / bird | [Roboflow Universe](https://universe.roboflow.com/mirkos-workspace-q51bt/airplane-heli-bird) | CC BY 4.0 |
 | flying-objects (thesis) | bird / plane / heli / insect | [Roboflow Universe](https://universe.roboflow.com/thesis-gb7nx/flying-objects-yulsy) | MIT |
 | flying-objects-ob | bird / aircraft / balloon | [Roboflow Universe](https://universe.roboflow.com/patrick-o-gorman/flying-objects-ob) | CC BY 4.0 |
 | SynDroneVision | synthetic background | [Zenodo](https://zenodo.org/records/13360116) | CC BY 4.0 |
