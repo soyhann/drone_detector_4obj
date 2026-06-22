@@ -11,10 +11,7 @@ helicopter a drone. Built with **RF-DETR**, exported to **ONNX** (`model.onnx`),
 
 See Unreal Engine Simulator (WIP) in action:
 
-<iframe width="560" height="315"
-  src="https://www.youtube.com/watch?v=N8pspm6U2eA"
-  frameborder="0" allowfullscreen></iframe>
-
+[![Youtube](assets/youtube.jpg)](https://www.youtube.com/watch?v=N8pspm6U2eA)
 ---
 
 ## Results (held-out `Evaluation dataset`)
