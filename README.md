@@ -7,7 +7,13 @@ It is trained as a **4-object** detector (`airplane / bird / drone / helicopter`
 **drone / no-drone** alarm: classifying the distractors explicitly is exactly what stops the model from calling a
 helicopter a drone. Built with **RF-DETR**, exported to **ONNX** (`model.onnx`), and deployed in an Unreal Engine simulator.
 
-> **Unreal Engine integration:** _TODO — add link to the UE project repo._
+> **Unreal Engine Drone Simulator:** _TODO — work in progress_
+
+See Unreal Engine Simulator (WIP) in action:
+
+<iframe width="560" height="315"
+  src="https://www.youtube.com/watch?v=N8pspm6U2eA"
+  frameborder="0" allowfullscreen></iframe>
 
 ---
 
